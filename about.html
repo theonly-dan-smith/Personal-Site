@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Daniel Smith</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+  <nav class="site-nav" role="navigation" aria-label="Site navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        Daniel Hart Smith
+      </a>
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <ul class="nav-links" role="list">
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="connect.html">Connect</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- About -->
+  <main class="page-content">
+    <div class="section-card">
+
+      <h2 class="section-title">About Me</h2>
+      <h3 class="about-subhead">Professional</h3>
+      <p class="body-text">
+        I've spent seven years in post-sales, partnering with digital marketing, sales enablement, and product organizations to grow revenue and transform how companies go to market. I've led strategic engagements in a professional services capacity and managed account portfolios exceeding $5M in annual revenue. A few moments I'm proudest of:
+      </p>
+      <ul class="body-text">
+        <li>Creating a new methodology for pricing sponsored social media posts that was adopted by over a dozen professional sports teams. The framework generated an additional $1M in annual revenue for the Vegas Golden Knights.</li>
+        <li>Partnering with SailPoint's Sales and Marketing leadership to adopt the Challenger sales methodology. After an extended engagement, our work earned a shoutout on a SailPoint earnings call for shortening their sales cycle by two thirds.</li>
+        <li>Building a customer success program from the ground up at Dovetail, designing it for scale and increasing net revenue retention from 97% to 116% over two years.</li>
+      </ul>
+
+      <h3 class="about-subhead">Personal</h3>
+      <p class="body-text">
+        I've been lucky enough to call a few corners of the world home. I was born in Johannesburg,
+        South Africa, and spent my early years in Mexico City before settling into a more conventional
+        childhood outside Boston. I still speak conversational Spanish, though with a distinctly Mexican
+        accent. I studied marketing at George Washington University and spent several years working in
+        D.C. before leaving to hike the Appalachian Trail end to end — something I'd wanted to do for
+        a long time. These days I'm based in San Francisco, where I've been for the past three years.
+      </p>
+
+      <div class="widget-area">
+        <p class="widget-area-label">Try my voice agent to chat about my career &rarr;</p>
+        <elevenlabs-convai agent-id="agent_0701kc52rnwyfcjtg4nxnyvctdbt"></elevenlabs-convai>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+
+</body>
+</html>

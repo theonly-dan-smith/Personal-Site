@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <!--
+      MAIN GEOMETRIC GRID PATTERN
+      A 120×120 tile combining:
+      - Halftone-inspired dots (brand reference)
+      - Intersecting grid lines
+      - Circles and squares (brand primitives)
+      All at very low opacity to stay behind content.
+    -->
+    <pattern id="geo-grid" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+      <!-- Thin structural grid lines -->
+      <line x1="0" y1="0" x2="120" y2="0" stroke="#111111" stroke-width="0.3" opacity="0.04"/>
+      <line x1="0" y1="60" x2="120" y2="60" stroke="#111111" stroke-width="0.3" opacity="0.04"/>
+      <line x1="0" y1="0" x2="0" y2="120" stroke="#111111" stroke-width="0.3" opacity="0.04"/>
+      <line x1="60" y1="0" x2="60" y2="120" stroke="#111111" stroke-width="0.3" opacity="0.04"/>
+
+      <!-- Primary circle — Vermillion -->
+      <circle cx="60" cy="60" r="3.5" fill="#E05010" opacity="0.06"/>
+
+      <!-- Corner dots — halftone reference, Prussian Blue -->
+      <circle cx="0" cy="0" r="1.5" fill="#1A4D6E" opacity="0.07"/>
+      <circle cx="120" cy="0" r="1.5" fill="#1A4D6E" opacity="0.07"/>
+      <circle cx="0" cy="120" r="1.5" fill="#1A4D6E" opacity="0.07"/>
+      <circle cx="120" cy="120" r="1.5" fill="#1A4D6E" opacity="0.07"/>
+
+      <!-- Mid-edge dots — smaller halftone -->
+      <circle cx="60" cy="0" r="1" fill="#1A4D6E" opacity="0.04"/>
+      <circle cx="0" cy="60" r="1" fill="#1A4D6E" opacity="0.04"/>
+      <circle cx="120" cy="60" r="1" fill="#1A4D6E" opacity="0.04"/>
+      <circle cx="60" cy="120" r="1" fill="#1A4D6E" opacity="0.04"/>
+
+      <!-- Geometric square — Ink, very subtle -->
+      <rect x="54" y="54" width="12" height="12" fill="none" stroke="#111111" stroke-width="0.4" opacity="0.03"/>
+    </pattern>
+
+    <!--
+      SECONDARY PATTERN — Larger scale geometric accent
+      A bigger tile that adds variation so the repeat isn't obvious.
+    -->
+    <pattern id="geo-accent" x="0" y="0" width="360" height="360" patternUnits="userSpaceOnUse">
+      <!-- Large concentric rings — Vermillion -->
+      <circle cx="180" cy="180" r="40" fill="none" stroke="#E05010" stroke-width="0.5" opacity="0.03"/>
+      <circle cx="180" cy="180" r="32" fill="none" stroke="#E05010" stroke-width="0.4" opacity="0.025"/>
+      <circle cx="180" cy="180" r="24" fill="none" stroke="#E05010" stroke-width="0.3" opacity="0.02"/>
+
+      <!-- Cross-hair marks at the quadrants — editorial/print reference -->
+      <line x1="172" y1="0" x2="188" y2="0" stroke="#111111" stroke-width="0.4" opacity="0.035"/>
+      <line x1="180" y1="-8" x2="180" y2="8" stroke="#111111" stroke-width="0.4" opacity="0.035"/>
+
+      <!-- Offset square — Amber, very faint -->
+      <rect x="30" y="30" width="18" height="18" fill="#EAD84A" opacity="0.025"/>
+
+      <!-- Offset square — Prussian Blue -->
+      <rect x="312" y="312" width="18" height="18" fill="none" stroke="#1A4D6E" stroke-width="0.5" opacity="0.035"/>
+
+      <!-- Diagonal connector — gives a sense of grid rhythm -->
+      <line x1="0" y1="0" x2="360" y2="360" stroke="#111111" stroke-width="0.2" opacity="0.015" stroke-dasharray="2 8"/>
+
+      <!-- Small Vermillion dot cluster — halftone density variation -->
+      <circle cx="90" cy="270" r="2" fill="#E05010" opacity="0.04"/>
+      <circle cx="96" cy="264" r="1.5" fill="#E05010" opacity="0.03"/>
+      <circle cx="84" cy="276" r="1" fill="#E05010" opacity="0.025"/>
+
+      <!-- Small Prussian dot cluster -->
+      <circle cx="270" cy="90" r="2" fill="#1A4D6E" opacity="0.04"/>
+      <circle cx="276" cy="84" r="1.5" fill="#1A4D6E" opacity="0.03"/>
+      <circle cx="264" cy="96" r="1" fill="#1A4D6E" opacity="0.025"/>
+    </pattern>
+
+    <!--
+      TERTIARY — Ultra-large pattern for non-repeating feel
+      Adds a few big geometric moments across 720px.
+    -->
+    <pattern id="geo-macro" x="0" y="0" width="720" height="720" patternUnits="userSpaceOnUse">
+      <!-- Large circle outline — Blush, barely there -->
+      <circle cx="600" cy="120" r="60" fill="none" stroke="#E8B4BC" stroke-width="0.6" opacity="0.04"/>
+
+      <!-- Large filled square — Amber, ghost -->
+      <rect x="80" y="520" width="48" height="48" fill="#EAD84A" opacity="0.02"/>
+
+      <!-- Concentric target — Forest -->
+      <circle cx="360" cy="360" r="80" fill="none" stroke="#1A5C42" stroke-width="0.4" opacity="0.02"/>
+      <circle cx="360" cy="360" r="64" fill="none" stroke="#1A5C42" stroke-width="0.3" opacity="0.018"/>
+      <circle cx="360" cy="360" r="48" fill="none" stroke="#1A5C42" stroke-width="0.3" opacity="0.015"/>
+
+      <!-- Registration-style crosshair — print/modernist reference -->
+      <line x1="355" y1="360" x2="365" y2="360" stroke="#1A5C42" stroke-width="0.4" opacity="0.025"/>
+      <line x1="360" y1="355" x2="360" y2="365" stroke="#1A5C42" stroke-width="0.4" opacity="0.025"/>
+
+      <!-- Horizontal rule fragment — editorial -->
+      <line x1="480" y1="540" x2="640" y2="540" stroke="#111111" stroke-width="0.3" opacity="0.025"/>
+
+      <!-- Scattered halftone dots — varying sizes for print texture -->
+      <circle cx="150" cy="200" r="1.2" fill="#E05010" opacity="0.035"/>
+      <circle cx="500" cy="400" r="1.8" fill="#1A4D6E" opacity="0.03"/>
+      <circle cx="200" cy="650" r="1" fill="#1A4D6E" opacity="0.025"/>
+      <circle cx="650" cy="600" r="1.4" fill="#E05010" opacity="0.03"/>
+      <circle cx="400" cy="100" r="0.8" fill="#111111" opacity="0.03"/>
+    </pattern>
+  </defs>
+
+  <!-- Layer 1: Fine geometric grid -->
+  <rect width="100%" height="100%" fill="url(#geo-grid)"/>
+
+  <!-- Layer 2: Medium accent shapes -->
+  <rect width="100%" height="100%" fill="url(#geo-accent)"/>
+
+  <!-- Layer 3: Large-scale macro elements -->
+  <rect width="100%" height="100%" fill="url(#geo-macro)"/>
+</svg>

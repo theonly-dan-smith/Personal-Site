@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience — Daniel Smith</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+  <nav class="site-nav" role="navigation" aria-label="Site navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        Daniel Hart Smith
+      </a>
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <ul class="nav-links" role="list">
+        <li><a href="about.html">About</a></li>
+        <li><a href="experience.html" class="active">Experience</a></li>
+        <li><a href="connect.html">Connect</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Experience -->
+  <main class="page-content">
+    <div class="section-card section-card--panel">
+
+      <div class="exp-header">
+        <div class="waypoint-badge" aria-label="Experience" style="margin-bottom: 0;">
+          <span class="waypoint-label">Experience</span>
+        </div>
+        <a href="resume.pdf" download="Daniel Hart Smith Resume.pdf" class="btn-download">
+          &#8595; Download Resume
+        </a>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Dovetail -->
+        <div class="timeline-entry">
+          <div class="timeline-meta">
+            <p class="timeline-company">Dovetail, Inc.</p>
+            <p class="timeline-dates">Jan 2023 – Nov 2025</p>
+          </div>
+          <div class="timeline-roles">
+            <div>
+              <p class="timeline-role-title">Sr. Renewals &amp; Growth Manager <span class="timeline-role-sub-dates">Mar – Nov 2025</span></p>
+              <ul class="timeline-bullets">
+                <li>Increased NRR from 103% to 116% within 12 months by designing and leading a structured contract renegotiation program responsible for 17% of company-wide revenue growth.</li>
+                <li>Developed a consultative renewal process that improved quarterly GRR by 5%.</li>
+                <li>Contributed over 50% of cross-sell pipeline through structured discovery and qualification.</li>
+                <li>Represented Dovetail as onstage host at the company's largest annual conference, engaging over 1,000 in-person and 10,000 virtual attendees.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="timeline-role-title">Scaled Customer Success Manager <span class="timeline-role-sub-dates">Jan 2023 – Mar 2025</span></p>
+              <ul class="timeline-bullets">
+                <li>Managed a portfolio of ~315 accounts totaling $5.1M in ARR, improving retention and expansion rates across the mid-market segment.</li>
+                <li>Established Dovetail's first premium onboarding program, reducing time-to-value for new accounts and standardizing success metrics across teams.</li>
+                <li>Built the company's first customer analytics infrastructure, enabling signal-based outreach playbooks, churn prevention playbooks, and data-driven business reviews.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- AT Sabbatical -->
+        <div class="at-note" role="note">
+          <span class="at-note-icon">&#129406;</span>
+          <span><strong>Appalachian Trail Sabbatical</strong> &mdash; Mid-2022 &mdash; Hiked all 2,194 miles from Georgia to Maine in five months.</span>
+        </div>
+
+        <div class="timeline-divider" aria-hidden="true"></div>
+
+        <!-- Challenger -->
+        <div class="timeline-entry">
+          <div class="timeline-meta">
+            <p class="timeline-company">Challenger, Inc.</p>
+            <p class="timeline-dates">2020 – 2022</p>
+          </div>
+          <div class="timeline-roles">
+            <div>
+              <p class="timeline-role-title">Senior Associate, Client Services</p>
+              <ul class="timeline-bullets">
+                <li>Delivered Challenger's sales methodology to 15–18 enterprise clients simultaneously, designing consultative selling programs for organizations including SailPoint, HPE, and Teledyne.</li>
+                <li>Achieved up to 60% reductions in sales cycle time and measurable increases in win rate and average deal size through adoption of Challenger-based commercial strategy.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-divider" aria-hidden="true"></div>
+
+        <!-- Skyword -->
+        <div class="timeline-entry">
+          <div class="timeline-meta">
+            <p class="timeline-company">Skyword Inc.</p>
+            <p class="timeline-dates">2018 – 2020</p>
+          </div>
+          <div class="timeline-roles">
+            <div>
+              <p class="timeline-role-title">Senior Customer Success Associate <span class="timeline-role-sub-dates">2019 – 2020</span></p>
+              <ul class="timeline-bullets">
+                <li>Managed a $1.7M portfolio of 63 clients, driving adoption of TrackMaven's analytics platform to improve digital marketing performance; exceeded renewal target by 20%.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="timeline-role-title">Professional Services Associate, Data &amp; Insights <span class="timeline-role-sub-dates">2018 – 2019</span></p>
+              <ul class="timeline-bullets">
+                <li>Transformed complex marketing data into actionable insights that informed enterprise clients' pricing, positioning, and content strategy decisions.</li>
+                <li>Redesigned sponsored content valuation models for major professional sports organizations — including the Vegas Golden Knights, LA Clippers, Denver Broncos, New York Islanders, and USTA — resulting in over $2M in additional annual revenue for one client.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.timeline -->
+
+      <div class="widget-area">
+        <p class="widget-area-label">Try my voice agent to chat about my career &rarr;</p>
+        <elevenlabs-convai agent-id="agent_0701kc52rnwyfcjtg4nxnyvctdbt"></elevenlabs-convai>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+
+</body>
+</html>
